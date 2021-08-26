@@ -1,3 +1,3 @@
-### Welcome to the Umit user Manual!
+# Welcome to the Umit user Manual!
 
 - Under construction. Stay tuned!
