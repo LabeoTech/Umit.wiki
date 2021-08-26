@@ -3,10 +3,11 @@
 Recent advances in genetic tools, such as fast-responding calcium indicators (e.g., GCaMP6f) as well as the increasingly accessible high-speed, high-resolution and high throughput longitudinal recording systems allowed the acquisition of faster and more detailed images at mesoscale level for months on large cohorts of animals. This generates large amounts of data that need to be stored, pre-processed and analyzed in a timely manner which can become a limiting factor as experiments become larger and more complex.   
 
 The *umIToolbox*, or *umIT* for short,  was created to provide a set of tools to manage and automate critical steps of processing large-scale imaging datasets. The toolbox is currently in active development and new features are added periodically. *umIT* is written in MATLAB and, currently, it consists mainly of four modules that manages the experiment metadata (i.e., information about experimental subjects and recordings), creates pipelines to import and pre-process data, provides data visualization tools and basic group comparison and statistical analysis (*currently under construction). All modules and functionalities can be accessed through the *umIToolbox main GUI*.   
-***
-
 [[https://github.com/S-Belanger/Umit/blob/master/wiki_images/umIT_4axis.png|alt=umIT_concept1]]
 ###### Fig 1. The 4 main roles of **umIT**.
+
+***
+
 
 
 ## How the toolbox manages data   
@@ -16,7 +17,9 @@ The management of the project datasets is done through a set of objects* that co
 
 In addition to the experiment management tool, the toolbox provides a series of **analysis functions** and a **pipeline** engine that allows the automation of several steps of the data processing.    
 
-These two modules (experiment management and data analysis) were created to be adaptable and easily extensible in order to fulfill the needs of different neuroimaging experiment designs.   
+These two modules (experiment management and data analysis) were created to be adaptable and easily extensible in order to fulfill the needs of different neuroimaging experiment designs.    
+   
+
 [[https://github.com/S-Belanger/Umit/blob/master/wiki_images/umIT_concept_org_img_exp.png|alt=umIT_concept2]]   
 ###### Fig 2. Conceptual organization of a typical imaging project.
 
