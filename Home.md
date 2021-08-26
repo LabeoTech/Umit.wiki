@@ -17,6 +17,7 @@ The management of the project datasets is done through a set of objects* that co
 In addition to the experiment management tool, the toolbox provides a series of **analysis functions** and a **pipeline** engine that allows the automation of several steps of the data processing.    
 
 These two modules (experiment management and data analysis) were created to be adaptable and easily extensible in order to fulfill the needs of different neuroimaging experiment designs.   
-
+[[https://github.com/S-Belanger/Umit/blob/master/wiki_images/umIT_concept_org_img_exp.png|alt=umIT_concept2]]   
+###### Fig 2. Conceptual organization of a typical imaging project.
 
 
