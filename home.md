@@ -1,1 +1,1 @@
-Visit our wiki page at [https://s-belanger.github.io/Umit](https://s-belanger.github.io/Umit)!
+Visit our wiki page at [https://labeotech.github.io/Umit](https://labeotech.github.io/Umit)!
